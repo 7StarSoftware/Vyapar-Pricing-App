@@ -1,0 +1,79 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#172338;background:#f7f8fc}header{height:64px;background:#fff;border-bottom:1px solid #e7eaf0;display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100% - 1360px)/2),6%)}.brand{display:flex;align-items:center;gap:9px;color:#12213a;text-decoration:none}.star{font-size:21px;color:#f5a400}.brand b{display:block;font-size:17px;line-height:17px}.brand small{display:block;color:#1768df;font-weight:bold;font-size:9px;letter-spacing:1px;text-align:center}.view{font-size:13px;color:#1768df;text-decoration:none;font-weight:600}main{max-width:1040px;margin:auto;padding:0 20px 50px}.intro{text-align:center;padding:0 0 48px}.intro h1{font-size:42px;line-height:1.13;margin:0 0 16px;font-weight:750;letter-spacing:-1px}.intro p{color:#64748b;font-size:14px;line-height:1.65;margin:0}.layout{display:grid;grid-template-columns:1.36fr 1fr;gap:20px;align-items:start}.chooser,.summary{background:#fff;border:1px solid #e4e8ef;border-radius:17px;box-shadow:0 12px 30px rgba(22,34,55,.06)}.chooser{padding:24px}.group+ .group{border-top:1px solid #e8ebf1;margin-top:21px;padding-top:21px}.group h3{display:flex;align-items:center;gap:9px;font-size:14px;margin:0 0 13px}.group h3 span{width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:#edf4ff;color:#1768df;font-size:12px}.grid{display:grid;gap:8px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.grid button{height:44px;border:1px solid #e1e6ee;border-radius:10px;background:#fff;color:#172338;font-size:14px;font-weight:600;cursor:pointer;transition:background .15s,border-color .15s,color .15s}.grid button:hover{border-color:#1768df}.grid button.selected{background:#eff5ff;border-color:#1768df;color:#1768df;box-shadow:0 0 0 1px rgba(23,104,223,.08)}.summary{position:relative;overflow:hidden;padding:25px}.summary:before{content:"";height:3px;position:absolute;left:0;right:0;top:0;background:#1768df}.topline{display:flex;justify-content:space-between;align-items:center}.topline span{font-size:10px;font-weight:bold;letter-spacing:.7px;color:#738096}.topline label{font-size:10px;font-weight:bold;color:#0b9b72;background:#effbf6;padding:6px 10px;border-radius:20px}.summary h2{font-size:20px;margin:8px 0 28px}.price{display:flex;align-items:baseline;gap:8px;padding:0 0 22px;border-bottom:1px solid #e7ebf1}.price small{font-size:12px;color:#64748b;font-weight:bold}.price strong{font-size:38px;letter-spacing:-1px}.detail{display:flex;justify-content:space-between;padding:12px 0;font-size:11px}.detail span{color:#738096}.detail b{font-size:11px}.detail:last-of-type{border-bottom:1px solid #e7ebf1;padding-bottom:15px}.order{width:100%;height:47px;margin-top:19px;border:0;border-radius:9px;background:#1768df;color:white;font-weight:bold;font-size:14px;cursor:pointer}.order:hover{background:#1059c4}.order span{margin-left:7px}.note{text-align:center;color:#738096;font-size:10px;margin:12px 0 0;line-height:1.5}@media(max-width:760px){header{padding:0 20px}.intro{padding:0 0 30px}.intro h1{font-size:32px}.desktop{display:none}.layout{grid-template-columns:1fr}.chooser{padding:19px}.summary{padding:22px}.price strong{font-size:34px}}@media(max-width:390px){.two{grid-template-columns:1fr}.intro h1{font-size:28px}}
+/* Updated proportions and professional plan icons */
+.layout{grid-template-columns:.88fr 1.12fr;gap:22px}
+.chooser{padding:20px}
+.summary{padding:32px;min-height:430px}
+.summary h2{font-size:23px;margin-bottom:32px}
+.price strong{font-size:46px}
+.detail{font-size:12px;padding:14px 0}
+.detail b{font-size:12px}
+.order{height:52px;margin-top:24px}
+.grid button{display:flex;align-items:center;justify-content:center;gap:9px}
+.plan-icon{width:19px;height:19px;flex:0 0 19px;color:#64748b}
+.grid button.selected .plan-icon{color:#1768df}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.summary{min-height:0;padding:24px}.summary h2{font-size:20px}.price strong{font-size:36px}}
+/* Corrected version chooser and card proportions */
+.version-main{max-width:1000px;padding-top:70px}.version-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:760px;margin:20px auto}.version-card{min-height:230px;padding:34px 28px;border:1px solid #e2e8f0;border-radius:18px;background:#fff;box-shadow:0 12px 30px rgba(22,34,55,.07);display:flex;align-items:center;flex-direction:column;justify-content:center;gap:14px;color:#172338;cursor:pointer;transition:transform .18s,border-color .18s,box-shadow .18s}.version-card:hover{transform:translateY(-3px);border-color:#1768df;box-shadow:0 16px 36px rgba(22,34,55,.11)}.version-card svg{width:42px;height:42px;color:#1768df;stroke-width:1.7}.version-card strong{font-size:22px}.version-card span{font-size:14px;color:#64748b;text-align:center;line-height:1.5}.view{display:flex;align-items:center;gap:6px;border:0;background:transparent;cursor:pointer}.version-badge{display:inline-block;margin:0 0 12px;padding:6px 12px;border-radius:20px;background:#eaf2ff;color:#1768df;font-size:12px;font-weight:700}.layout{grid-template-columns:.82fr 1.18fr;gap:24px}.chooser{padding:18px}.summary{padding:34px;min-height:440px}.summary h2{font-size:24px;margin-bottom:34px}.price strong{font-size:48px}.group h3{font-size:13px}.grid button{gap:8px}.grid button svg{width:18px;height:18px;flex:0 0 18px;color:#64748b}.grid button.selected svg{color:#1768df}
+@media(max-width:760px){.version-main{padding-top:35px}.version-options{grid-template-columns:1fr}.version-card{min-height:190px}.layout{grid-template-columns:1fr}.summary{min-height:0;padding:24px}.summary h2{font-size:20px}.price strong{font-size:36px}}
+
+/* Latest version: give the selection panel more room and keep price summary compact */
+.layout{grid-template-columns:1.22fr .78fr;gap:22px}
+.chooser{padding:24px}
+.summary{padding:25px;min-height:0}
+.summary h2{font-size:21px;margin-bottom:24px}
+.price strong{font-size:38px}
+.detail{padding:11px 0}
+.order{height:48px;margin-top:18px}
+.device-icons{display:inline-flex;align-items:center;gap:2px}
+.device-icons svg:first-child{width:19px;height:19px;color:#2563eb}
+.device-icons svg:last-child{width:15px;height:19px;color:#0d9488}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.chooser{padding:19px}.summary{padding:22px}.summary h2{font-size:20px}.price strong{font-size:34px}}
+
+
+/* Final requested sizing: compact selector, prominent final price, app-friendly mobile layout */
+.layout{grid-template-columns:.78fr 1.22fr;gap:20px;align-items:stretch}
+.chooser{padding:16px}
+.summary{padding:34px;min-height:410px}
+.summary h2{font-size:24px;margin-bottom:30px}
+.price strong{font-size:54px;line-height:1.1}
+.price{gap:10px;padding-bottom:25px}
+.detail{padding:13px 0;font-size:12px}
+.detail b{font-size:12px}
+.order{height:52px;font-size:15px}
+@media(max-width:760px){
+ main{width:100%;padding-left:14px;padding-right:14px;padding-bottom:28px}
+ header{padding:0 14px}
+ .intro{padding-bottom:24px}
+ .intro h1{font-size:clamp(25px,7vw,32px);letter-spacing:-.5px}
+ .layout{grid-template-columns:minmax(0,1fr);gap:14px}
+ .chooser{padding:15px;border-radius:14px}
+ .group+.group{margin-top:15px;padding-top:15px}
+ .grid{gap:7px}
+ .grid button{min-width:0;height:auto;min-height:42px;padding:8px 5px;font-size:12px;white-space:normal;line-height:1.2}
+ .grid button svg{width:16px;height:16px;flex:0 0 16px}
+ .summary{padding:23px 20px;min-height:0;border-radius:14px}
+ .summary h2{font-size:21px;margin-bottom:20px}
+ .price strong{font-size:clamp(38px,11vw,50px)}
+ .detail{padding:11px 0}
+ .order{margin-top:16px}
+}
+@media(max-width:360px){.grid button{font-size:11px;padding:7px 3px}.chooser{padding:12px}.summary{padding:20px 16px}.price strong{font-size:36px}}
+
+/* Currency selector in the final-price card */
+.currency-label{display:block;margin:14px 0 6px;font-size:.82rem;font-weight:700;color:var(--muted,#64748b)}
+.currency-select{width:100%;min-width:0;padding:10px 12px;border:1px solid #dbe3ee;border-radius:10px;background:#fff;color:#172033;font:inherit;}
+@media(max-width:600px){.currency-select{font-size:16px;padding:12px}.summary{min-width:0;width:100%;box-sizing:border-box}}
+/* Currency choices use compact button tiles, matching the plan selectors. */
+.currency-label{display:block;margin:14px 0 8px;font-size:12px;font-weight:700;color:#738096}
+.currency-buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-bottom:18px}
+.currency-buttons button{height:36px;min-width:0;padding:6px 8px;font-size:12px;gap:6px}
+.currency-buttons button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:760px){.currency-buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.currency-buttons button{height:38px;font-size:12px;padding:6px}}
+
+.brand-logo{width:38px;height:38px;object-fit:contain;border-radius:50%;display:block}.brand b{font-size:17px}
+@media(max-width:390px){.brand-logo{width:32px;height:32px}}
+
+/* Price currency symbol: show symbol only and make it clearly readable. */
+.price .price-symbol{font-size:clamp(22px,3vw,30px);font-weight:700;line-height:1;color:#64748b;letter-spacing:0;vertical-align:baseline}
+@media(max-width:760px){.price .price-symbol{font-size:24px}}
+.lifetime-notice{margin:12px 0;padding:12px 14px;border:1px solid #f2c879;background:#fff8e8;color:#7c4a03;border-radius:10px;font-size:13px;line-height:1.5;font-weight:600}
