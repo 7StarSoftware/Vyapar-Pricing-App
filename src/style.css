@@ -77,3 +77,11 @@
 .price .price-symbol{font-size:clamp(22px,3vw,30px);font-weight:700;line-height:1;color:#64748b;letter-spacing:0;vertical-align:baseline}
 @media(max-width:760px){.price .price-symbol{font-size:24px}}
 .lifetime-notice{margin:12px 0;padding:12px 14px;border:1px solid #f2c879;background:#fff8e8;color:#7c4a03;border-radius:10px;font-size:13px;line-height:1.5;font-weight:600}
+
+/* Three-card version landing page including plan comparison */
+.version-options{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1000px;gap:18px}
+.version-card{min-width:0;text-decoration:none;text-align:center}
+.version-card em{font-style:normal;font-size:13px;font-weight:700;color:#1768df;margin-top:2px}
+.compare-version-card{border-color:#dbeafe;background:linear-gradient(155deg,#fff 0%,#f4f8ff 100%)}
+.compare-version-card svg{color:#0d9488}
+@media(max-width:760px){.version-options{grid-template-columns:1fr;max-width:440px;gap:14px}.version-card{min-height:165px;padding:24px 20px}.version-card svg{width:36px;height:36px}}
