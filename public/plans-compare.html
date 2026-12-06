@@ -11,16 +11,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root{--red:#ed1c3b;--orange:#ff8b24;--ink:#20212a;--muted:#6c7280;--paper:#fff;--bg:#fff7f2}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:linear-gradient(145deg,#fff7ed,#fff 48%,#fff0f2)}
-    .topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between;padding:13px clamp(16px,4vw,54px)}
-    .brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:800;color:var(--red);letter-spacing:-1px}.brand-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#ffb52e,#ed1c3b);display:grid;place-items:center;color:white;font-weight:900}
-    .actions{display:flex;gap:9px;align-items:center}.btn{border:0;border-radius:10px;padding:11px 15px;font:600 13px Inter;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn-primary{background:var(--red);color:white;box-shadow:0 5px 14px #ed1c3b30}.btn-light{background:#fff1e9;color:#a93d28}
-    .hero{max-width:1120px;margin:0 auto;padding:54px 20px 26px;text-align:center}.eyebrow{display:inline-block;border-radius:99px;padding:7px 12px;background:#ffe8dc;color:#b84628;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.08;letter-spacing:-2px;margin:17px 0 12px}.hero h1 span{color:var(--red)}.hero p{color:var(--muted);max-width:650px;margin:0 auto;line-height:1.7;font-size:15px}
-    .toolbar{max-width:1000px;margin:24px auto 20px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.page-tabs{display:flex;gap:7px;flex-wrap:wrap}.tab{border:1px solid #f0d9d0;background:white;border-radius:99px;padding:9px 14px;font:600 12px Inter;color:#666;cursor:pointer}.tab.active{background:var(--red);border-color:var(--red);color:#fff}.hint{font-size:12px;color:var(--muted)}
-    .pages{max-width:1000px;margin:0 auto;padding:0 20px 55px;display:grid;gap:25px}.page-card{background:#fff;border-radius:18px;padding:12px;box-shadow:0 12px 35px #6e2a1912;border:1px solid #f2e6e1;overflow:hidden}.page-head{display:flex;justify-content:space-between;align-items:center;padding:5px 7px 12px}.page-head strong{font-size:13px}.page-head span{font-size:11px;color:#9296a0}.page-card img{display:block;width:100%;height:auto;border-radius:9px;cursor:zoom-in;background:#f7f7f7}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:82px;max-width:100%;overflow-x:hidden}
+    body{margin:0;max-width:100%;overflow-x:hidden;font-family:Inter,Arial,sans-serif;color:var(--ink);background:linear-gradient(145deg,#fff7ed,#fff 48%,#fff0f2)}
+    img{display:block;max-width:100%;height:auto}
+    .topbar{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px clamp(14px,4vw,54px)}
+    .brand{display:flex;align-items:center;gap:10px;min-width:0;font-size:22px;font-weight:800;color:var(--red);letter-spacing:-1px;white-space:nowrap}.brand-mark{flex:0 0 34px;width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#ffb52e,#ed1c3b);display:grid;place-items:center;color:white;font-weight:900}
+    .actions{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.btn{min-height:40px;border:0;border-radius:10px;padding:10px 14px;font:600 13px Inter;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}.btn-primary{background:var(--red);color:white;box-shadow:0 5px 14px #ed1c3b30}.btn-light{background:#fff1e9;color:#a93d28}
+    .hero{width:100%;max-width:1120px;margin:0 auto;padding:52px 20px 24px;text-align:center}.eyebrow{display:inline-block;border-radius:99px;padding:7px 12px;background:#ffe8dc;color:#b84628;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.08;letter-spacing:-2px;margin:17px 0 12px}.hero h1 span{color:var(--red)}.hero p{color:var(--muted);max-width:650px;margin:0 auto;line-height:1.7;font-size:15px}
+    .toolbar{width:100%;max-width:none;margin:0;padding:10px clamp(14px,4vw,54px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #f2e9e5;background:rgba(255,255,255,.96)}.page-tabs{display:flex;gap:7px;flex-wrap:wrap;min-width:0}.tab{min-height:38px;border:1px solid #f0d9d0;background:white;border-radius:99px;padding:9px 14px;font:600 12px Inter;color:#666;cursor:pointer}.tab.active{background:var(--red);border-color:var(--red);color:#fff}.hint{font-size:12px;color:var(--muted)}
+    .pages{width:100%;max-width:1000px;margin:0 auto;padding:0 20px 55px;display:grid;gap:25px}.page-card{min-width:0;background:#fff;border-radius:18px;padding:12px;box-shadow:0 12px 35px #6e2a1912;border:1px solid #f2e6e1;overflow:hidden;scroll-margin-top:82px}.page-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 7px 12px}.page-head strong{font-size:13px;min-width:0}.page-head span{font-size:11px;color:#9296a0;text-align:right;flex:0 0 auto}.page-image-wrap{position:relative;width:100%;line-height:0}.page-card img{display:block;width:100%;max-width:100%;height:auto;border-radius:9px;cursor:zoom-in;background:#f7f7f7;object-fit:contain}.order-hotspot{position:absolute;display:block;z-index:3;line-height:normal;background:transparent;border:0;cursor:pointer;text-decoration:none;color:transparent;font-size:0}.order-hotspot:focus-visible{outline:3px solid #16a34a;outline-offset:2px;border-radius:4px}
     .footer{text-align:center;padding:26px 18px 35px;color:#7b7f89;font-size:12px;border-top:1px solid #f1e5e0}.footer a{color:var(--red);font-weight:700;text-decoration:none}
-    .viewer{position:fixed;inset:0;background:#101116f2;z-index:20;display:none;align-items:center;justify-content:center;padding:20px}.viewer.open{display:flex}.viewer img{max-width:96vw;max-height:90vh;object-fit:contain;box-shadow:0 15px 50px #0008}.close{position:absolute;right:20px;top:15px;border:0;background:#ffffff20;color:white;border-radius:50%;width:42px;height:42px;font-size:25px;cursor:pointer}.viewnote{position:absolute;bottom:14px;color:#ddd;font-size:12px}
-    @media(max-width:600px){.topbar{padding:10px 14px}.brand{font-size:19px}.btn{padding:10px 11px}.hero{padding-top:38px}.hero h1{letter-spacing:-1px}.toolbar{align-items:flex-start}.pages{padding:0 10px 35px;gap:16px}.page-card{padding:7px;border-radius:13px}.page-head{padding:5px 4px 9px}}
+    .viewer{position:fixed;inset:0;background:#101116f5;z-index:99999;display:none;flex-direction:column;align-items:center;justify-content:center;padding:12px;overflow:hidden;isolation:isolate}.viewer.open{display:flex}.viewer-toolbar{flex:0 0 auto;width:min(100%,900px);display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:0 0 10px}.viewer-control{width:42px;height:42px;border:0;border-radius:10px;background:#ffffff20;color:white;font-size:22px;cursor:pointer}.viewer-stage{flex:1 1 auto;min-height:0;width:100%;overflow:auto;display:flex;align-items:center;justify-content:center;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom}.viewer img{display:block;width:auto;height:auto;max-width:calc(100vw - 28px);max-height:calc(100vh - 118px);max-height:calc(100dvh - 118px);object-fit:contain;object-position:center;box-shadow:0 15px 50px #0008;transform-origin:top center}.viewer img.zoomed{max-width:none;max-height:none;width:min(180%,1100px);cursor:zoom-out}.viewnote{color:#ddd;font-size:11px;text-align:center;padding-top:8px}
+    @media(max-width:700px){
+      html{scroll-padding-top:180px}.topbar{position:fixed;top:0;left:0;right:0;width:100%;align-items:flex-start;flex-direction:column;padding:11px 12px;gap:8px}.brand{font-size:19px;white-space:normal;flex-wrap:wrap;gap:8px}.brand span{font-size:11px!important}.actions{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.actions .btn{width:100%;padding:10px 7px;font-size:11px;white-space:normal;text-align:center}.actions .btn-primary{grid-column:1/-1}.hero{padding:34px 14px 18px}.hero h1{font-size:clamp(28px,8vw,38px);letter-spacing:-1px}.hero p{font-size:14px;line-height:1.6}.toolbar{margin:0;padding:8px 12px;align-items:flex-start;flex-direction:column}.page-tabs{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.tab{width:100%;min-height:42px;padding:8px 7px;font-size:11px;white-space:normal}.hint{padding-left:2px}.pages{padding:0 9px 30px;gap:14px}.page-card{padding:7px;border-radius:12px;scroll-margin-top:12px}.page-head{padding:4px 3px 8px;align-items:flex-start}.page-head strong{font-size:11px;line-height:1.35}.page-head span{font-size:9px;line-height:1.35}.page-card img{width:100%;height:auto;max-width:100%;object-fit:contain}.viewer{padding:8px}.viewer-toolbar{padding-bottom:7px}.viewer-stage{flex:1 1 auto;min-height:0;height:auto;align-items:center}.viewer img{max-width:calc(100vw - 16px);max-height:calc(100dvh - 112px);width:auto}.viewer img.zoomed{width:180%;max-width:none}.viewnote{font-size:10px;padding-top:6px}
+    }
+    @media(max-width:360px){.brand{font-size:17px}.actions .btn{font-size:10px}.page-tabs{grid-template-columns:1fr}.page-head span{max-width:38%}}
   </style>
 </head>
 <body>
@@ -31,12 +37,6 @@
       <a class="btn btn-light" href="https://vyaparapp.in/?referrer_code=1PJ6KE7" target="_blank" rel="noopener">Official Website ↗</a>
       <a class="btn btn-primary" href="/vyapar-features-comparison.pdf" download>↓ Download PDF</a>
     </div>
-  </header>
-  <section class="hero">
-    <span class="eyebrow">Feature guide · 2026</span>
-    <h1>Compare <span>Vyapar Plans</span><br>Side by Side</h1>
-    <p>Explore the plan features and capabilities in the comparison pages below. Select a page to jump directly to it, or tap any page to view it larger.</p>
-  </section>
   <nav class="toolbar" aria-label="Comparison pages">
     <div class="page-tabs">
       <button class="tab active" data-target="page-1">Page 1 · Billing</button>
@@ -44,29 +44,42 @@
       <button class="tab" data-target="page-3">Page 3 · Settings</button>
       <button class="tab" data-target="page-4">Page 4 · Reports & More</button>
     </div>
-    <span class="hint">Tap a page to zoom in</span>
+    <span class="hint">Select a page to view it</span>
   </nav>
+  </header>
+  <section class="hero">
+    <span class="eyebrow">Feature guide · 2026</span>
   <main class="pages">
-    <article class="page-card" id="page-1"><div class="page-head"><strong>01 — Billing & Transactions</strong><span>Original PDF page 2</span></div><img src="/pages/page-1.png" alt="Vyapar comparison page showing Billing and Transactions features" loading="lazy"></article>
-    <article class="page-card" id="page-2"><div class="page-head"><strong>02 — Item & Party Management</strong><span>Original PDF page 3</span></div><img src="/pages/page-2.png" alt="Vyapar comparison page showing Item and Party Management features" loading="lazy"></article>
-    <article class="page-card" id="page-3"><div class="page-head"><strong>03 — Settings & Features</strong><span>Original PDF page 4</span></div><img src="/pages/page-3.png" alt="Vyapar comparison page showing Settings features" loading="lazy"></article>
-    <article class="page-card" id="page-4"><div class="page-head"><strong>04 — Growth, Reports, Utilities & Accounting</strong><span>Original PDF page 5</span></div><img src="/pages/page-4.png" alt="Vyapar comparison page showing Growth, Reports, Utilities and Accounting features" loading="lazy"></article>
+    <article class="page-card" id="page-1"><div class="page-head"><strong>01 — Billing & Transactions</strong><span>Original PDF page 2</span></div><div class="page-image-wrap"><img src="/pages/page-1.png" alt="Vyapar comparison page showing Billing and Transactions features" loading="lazy"><a class="order-hotspot" style="left:4.6%;top:5.1%;width:39.5%;height:2.3%" href="https://wa.me/923057027172?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Vyapar%20software." target="_blank" rel="noopener" aria-label="Order Now on WhatsApp">Order Now</a></div></article>
+    <article class="page-card" id="page-2"><div class="page-head"><strong>02 — Item & Party Management</strong><span>Original PDF page 3</span></div><div class="page-image-wrap"><img src="/pages/page-2.png" alt="Vyapar comparison page showing Item and Party Management features" loading="lazy"><a class="order-hotspot" style="left:3.7%;top:5.1%;width:39.5%;height:2.3%" href="https://wa.me/923057027172?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Vyapar%20software." target="_blank" rel="noopener" aria-label="Order Now on WhatsApp">Order Now</a><a class="order-hotspot" style="left:43.6%;top:97.1%;width:39.5%;height:2.3%" href="https://wa.me/923057027172?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Vyapar%20software." target="_blank" rel="noopener" aria-label="Order Now on WhatsApp">Order Now</a></div></article>
+    <article class="page-card" id="page-3"><div class="page-head"><strong>03 — Settings & Features</strong><span>Original PDF page 4</span></div><div class="page-image-wrap"><img src="/pages/page-3.png" alt="Vyapar comparison page showing Settings features" loading="lazy"><a class="order-hotspot" style="left:43%;top:2.1%;width:42%;height:2.5%" href="https://wa.me/923057027172?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Vyapar%20software." target="_blank" rel="noopener" aria-label="Order Now on WhatsApp">Order Now</a></div></article>
+    <article class="page-card" id="page-4"><div class="page-head"><strong>04 — Growth, Reports, Utilities & Accounting</strong><span>Original PDF page 5</span></div><div class="page-image-wrap"><img src="/pages/page-4.png" alt="Vyapar comparison page showing Growth, Reports, Utilities and Accounting features" loading="lazy"><a class="order-hotspot" style="left:43.5%;top:2.7%;width:40%;height:2.5%" href="https://wa.me/923057027172?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Vyapar%20software." target="_blank" rel="noopener" aria-label="Order Now on WhatsApp">Order Now</a><a class="order-hotspot" style="left:44%;top:96.9%;width:40%;height:2.5%" href="https://wa.me/923057027172?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Vyapar%20software." target="_blank" rel="noopener" aria-label="Order Now on WhatsApp">Order Now</a></div></article>
   </main>
   <footer class="footer">For plan details and purchase, visit <a href="https://vyaparapp.in/?referrer_code=1PJ6KE7" target="_blank" rel="noopener">Vyapar official website</a>.</footer>
-  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Enlarged comparison page"><button class="close" aria-label="Close">×</button><img id="largeImage" alt="Enlarged comparison page"><div class="viewnote">Click outside the page or press Esc to close</div></div>
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Enlarged comparison page"><div class="viewer-toolbar"><button class="viewer-control" id="zoomToggle" type="button" aria-label="Zoom image">＋</button><button class="viewer-control" id="closeViewer" type="button" aria-label="Close">×</button></div><div class="viewer-stage" id="viewerStage"><img id="largeImage" alt="Enlarged comparison page"></div><div class="viewnote">Tap + to enlarge · Scroll or pinch to inspect · Press Esc to close</div></div>
   <script>
-    document.querySelectorAll('.tab').forEach(button=>button.addEventListener('click',()=>{
-      document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
-      button.classList.add('active');document.getElementById(button.dataset.target).scrollIntoView({behavior:'smooth',block:'start'});
+    const topbar=document.querySelector('.topbar');
+    function syncHeaderSpace(){document.body.style.paddingTop=topbar.offsetHeight+'px';}
+    syncHeaderSpace();
+    window.addEventListener('resize',syncHeaderSpace);
+    if('ResizeObserver' in window){new ResizeObserver(syncHeaderSpace).observe(topbar);}
+    const pageCards=[...document.querySelectorAll('.page-card')];
+    function showPage(id){
+      document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.target===id));
+      pageCards.forEach(card=>{card.hidden=card.id!==id;});
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    document.querySelectorAll('.tab').forEach(button=>button.addEventListener('click',()=>showPage(button.dataset.target)));
+    showPage('page-1');
+    const viewer=document.getElementById('viewer'),large=document.getElementById('largeImage'),stage=document.getElementById('viewerStage'),zoomToggle=document.getElementById('zoomToggle');
+    document.querySelectorAll('.page-card img').forEach(img=>img.addEventListener('click',()=>{
+      large.src=img.src;large.alt=img.alt;large.classList.remove('zoomed');zoomToggle.textContent='＋';stage.scrollTop=0;stage.scrollLeft=0;viewer.classList.add('open');document.body.style.overflow='hidden';
     }));
-    const viewer=document.getElementById('viewer'),large=document.getElementById('largeImage');
-    document.querySelectorAll('.page-card img').forEach(img=>img.addEventListener('click',()=>{large.src=img.src;large.alt=img.alt;viewer.classList.add('open')}));
-    function closeViewer(){viewer.classList.remove('open');large.src=''}
-    viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.classList.contains('close'))closeViewer()});
+    function closeViewer(){viewer.classList.remove('open');large.src='';large.classList.remove('zoomed');document.body.style.overflow=''}
+    document.getElementById('closeViewer').addEventListener('click',closeViewer);
+    zoomToggle.addEventListener('click',()=>{const zoomed=large.classList.toggle('zoomed');zoomToggle.textContent=zoomed?'−':'＋';stage.scrollTop=0;stage.scrollLeft=0;});
+    viewer.addEventListener('click',e=>{if(e.target===viewer)closeViewer()});
     document.addEventListener('keydown',e=>{if(e.key==='Escape')closeViewer()});
-    const cards=[...document.querySelectorAll('.page-card')];
-    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const id=entry.target.id;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.target===id))}}),{threshold:.35});
-    cards.forEach(card=>observer.observe(card));
   </script>
 </body>
 </html>
